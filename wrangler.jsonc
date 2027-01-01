@@ -1,0 +1,7 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "englizi-youtube-duration",
+  "main": "worker.js",
+  "compatibility_date": "2027-01-01"
+}
